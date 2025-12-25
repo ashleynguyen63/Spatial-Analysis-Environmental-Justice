@@ -1,8 +1,6 @@
 # :artificial_satellite: Spatial Module
 
-[![Reproducibility Check](https://github.com/espm-157/spatial-module-3-ashley-erin/actions/workflows/main.yml/badge.svg)](https://github.com/espm-157/spatial-module-3-ashley-erin/actions/workflows/main.yml)
-
-## Team Members
+## Contributors
 
 🏙️ Ashley Nguyen
 🌆 Erin Dominguez
